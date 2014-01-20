@@ -14,7 +14,7 @@ link_id берется как id таблицы [links](links_ru), а name и va
 <tr><td>crashfilemail</td><td>логическое</td><td>false</td><td>Вызывать узел при появлении новых файлов</td></tr>
 <tr><td>areaautocreate</td><td>логическое</td><td>false</td><td>Автоматически создать эху, если ее нету на узле</td></tr>
 <tr><td>fileautocreate</td><td>логическое</td><td>false</td><td>Автоматически создать фэху, если ее нету на узле</td></tr>
-<tr><td>pollbytimeout</td><td>логическое</td><td>true</td><td>Вызывать по [таймеру](config_ru)</td></tr>
+<tr><td>pollbytimeout</td><td>логическое</td><td>true</td><td>Вызывать по таймеру?</td></tr>
 <tr><td>areafix</td><td>логическое</td><td>true</td><td>Включен робот areafix</td></tr>
 <tr><td>filefix</td><td>логическое</td><td>true</td><td>Включен робот filefix</td></tr>
 <tr><td>scriptfix</td><td>логическое</td><td>false</td><td>Включен робот scriptfix</td></tr>
