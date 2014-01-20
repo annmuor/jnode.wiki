@@ -16,7 +16,7 @@
 * Slackware Linux 2.6 i686, PostgreSQL9, JRE1.7
 * Arch Linux 3.12 x86_64, PostgreSQL9, JRE1.7
 * Arch Linux 3.12 x86_64, MySQL5, JRE1.7
-* QNAP TS459 ( роутер ) i586, MySQL5, JRE1.7
+* QNAP TS459 ( СХД ) i586, MySQL5, JRE1.7
 * ?? Linux ??, H2 1.3.??, JRE1.7
 
 
