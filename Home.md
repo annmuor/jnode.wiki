@@ -1,5 +1,5 @@
 # jNode FTN Software platform WIKI
 ## Choose your language /  Выберите язык
 
-### [Русский](HOME_RU) 
-### [English](HOME_EN)
+### [Русский](wiki/HOME_RU) 
+### [English](wiki/HOME_EN)
