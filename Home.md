@@ -1,3 +1,5 @@
-Welcome to the jnode wiki!
+# jNode FTN Software platform WIKI
+## Choose your language /  Выберите язык
 
-[Last nightly binaries - here](https://manjago.ci.cloudbees.com/job/jnode/)
+### [Русский](HOME_RU) 
+### [English](HOME_EN)
