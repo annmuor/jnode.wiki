@@ -20,7 +20,18 @@
 
 ![](http://i.imgur.com/3coOVpC.png)
 
-4. Создать пользователя и перейти в него
+4. Создать пользователя jnode командой **useradd -m -U jnode** , сделать **su jnode** и **cd**
+
+![](http://i.imgur.com/zyFuQFH.png)
 
 ### Установка jNode
-* Скачать последний [релиз jNode](https://github.com/kreon/jnode/releases/tag/1.0)
+Все действия производятся от пользователя _jnode_
+* Скачать последний [релиз jNode](https://github.com/kreon/jnode/releases/tag/1.0), например командой **wget https://github.com/kreon/jnode/releases/download/1.0/jnode-1.4-release-multidb-37378bc5.zip -O jnode.zip**
+
+![](http://i.imgur.com/Qo01LzF.png)
+
+* Распаковать командой **unzip -d .. _jnode.zip_**
+
+![](http://i.imgur.com/NCK9gPr.png)
+
+* Отредактировать файл _etc/jnode.nix.conf_ как указано в файле
