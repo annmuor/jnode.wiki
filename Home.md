@@ -7,4 +7,4 @@
 
 ***
 ## Инструкции по установке
-[CentOS 5/6, MySQL](wiki/centos_mysql_ru)
+### [CentOS 5/6, MySQL](wiki/centos_mysql_ru)
