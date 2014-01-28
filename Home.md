@@ -3,3 +3,8 @@
 
 ### [Русский](wiki/HOME_RU) 
 ### [English](wiki/HOME_EN)
+
+
+***
+## Инструкции по установке
+[CentOS 5/6, MySQL](wiki/centos_mysql_ru)
