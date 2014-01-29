@@ -1,5 +1,6 @@
-**** F.A.Q. для пользователей jNode от 11.01.2014 ****
-**** Обновлено 30.01.2014 ****
+## F.A.Q. для пользователей jNode от 11.01.2014 
+
+### Обновлено 30.01.2014
 
 **Q**: А что это вообще такое?
 
@@ -87,12 +88,12 @@
 
  > Перенаправление нетмейла с 2:5020/848.0 на 2:5020/849.1
 
-_INSERT INTO rewrite(nice,type,last,ota,nta) VALUES(10,'NETMAIL',true,'^2:5020\/848$','2:5020/849.1');_
+**INSERT INTO rewrite(nice,type,last,ota,nta) VALUES(10,'NETMAIL',true,'^2:5020\/848$','2:5020/849.1');**
 
  > Написание нетмейла "от имени" робота с технического пойнта ( типа afix848 - 
  > AreaFix @ 2:5020/848 )
 
-_INSERT INTO rewrite(nice,type,last,ofa,otn,nfa,ntn,ns) VALUES(10,'NETMAIL',true,'^2:5020\/849\.1$', '^afix848$', '2:5020/848', 'AreaFix', 'password');_
+**INSERT INTO rewrite(nice,type,last,ofa,otn,nfa,ntn,ns) VALUES(10,'NETMAIL',true,'^2:5020\/849\.1$', '^afix848$', '2:5020/848', 'AreaFix', 'password');**
 
 
 **Q**: А на XXX работает?
@@ -122,20 +123,20 @@ _Воспользоваться веб-мордой._
 
  DB> Как подписать/отписать линка на эху/эхи?
 
-_INSERT INTO subscription SELECT l.id AS lid,e.id AS eid FROM links l,echoarea e WHERE NOT EXISTS (SELECT link_id FROM subscription WHERE link_id=l.id AND echoarea_id=e.id) AND e.name='Имя эхи' AND l.ftn_address='Адрес узла';_
+**INSERT INTO subscription SELECT l.id AS lid,e.id AS eid FROM links l,echoarea e WHERE NOT EXISTS (SELECT link_id FROM subscription WHERE link_id=l.id AND echoarea_id=e.id) AND e.name='Имя эхи' AND l.ftn_address='Адрес узла';**
 
  DB> Как узнать эхи, на которые никто не подписан?
 
-_SELECT e.name FROM echoarea e WHERE (SELECT COUNT(*) FROM subscription WHERE echoarea_id=e.id)=1;_
-1 - подписан только аплинк, 0 - вообще нет подписки.
+**SELECT e.name FROM echoarea e WHERE (SELECT COUNT(*) FROM subscription WHERE echoarea_id=e.id)=1;**
+// 1 - подписан только аплинк, 0 - вообще нет подписки.
 
  DB> Как вывести всю подписку линка?
 
-_SELECT e.name FROM echoarea e RIGHT JOIN subscription s ON (s.echoarea_id=e.id) RIGHT JOIN links l ON (l.id=s.link_id) WHERE l.ftn_address='Адрес линка';_
+**SELECT e.name FROM echoarea e RIGHT JOIN subscription s ON (s.echoarea_id=e.id) RIGHT JOIN links l ON (l.id=s.link_id) WHERE l.ftn_address='Адрес линка';**
 
  DB> Как вывести всех линков с подпиской на конкретную эху?
 
-_SELECT l.ftn_address FROM echoarea e RIGHT JOIN subscription s ON (s.echoarea_id=e.id) RIGHT JOIN links l ON (l.id=s.link_id) WHERE e.name='Имя эхи';_
+**SELECT l.ftn_address FROM echoarea e RIGHT JOIN subscription s ON (s.echoarea_id=e.id) RIGHT JOIN links l ON (l.id=s.link_id) WHERE e.name='Имя эхи';**
 
 
 **Q**: Я нашел баг! Что делать?
