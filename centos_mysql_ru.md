@@ -14,7 +14,7 @@
 
 > CREATE USER 'jnode'@'localhost';
 > SET PASSWORD FOR 'jnode@'localhost' = PASSWORD('jnode');
-> CREATE DATABASE jnode;
+> CREATE DATABASE jnode CHARACTER SET utf8 COLLATE utf8_general_ci;
 > GRANT ALL ON jnode.* TO 'jnode'@'localhost';
 > FLUSH PRIVILEGES;
 
@@ -35,3 +35,7 @@
 ![](http://i.imgur.com/NCK9gPr.png)
 
 * Отредактировать файл _etc/jnode.nix.conf_ как указано в файле
+
+* Перейди в директорию **bin** и запустить **sh run.sh**
+
+* Настроить :-)
