@@ -12,3 +12,7 @@
 ***
 ## F.A.Q.
 ### [Русский F.A.Q.](wiki/faq_ru)
+
+***
+## HOWTO
+### [Русские HOWTO](howto_ru)
