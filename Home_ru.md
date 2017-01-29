@@ -18,6 +18,7 @@
 * Arch Linux 3.12 x86_64, PostgreSQL9, JRE1.7
 * Arch Linux 3.12 x86_64, MySQL5, JRE1.7
 * QNAP TS459 ( СХД ) i586, MySQL5, JRE1.7
+* FreeBSD 8.x, i386, MySQL5, OpenJDK 1.6
 * ?? Linux ??, H2 1.3.??, JRE1.7
 * OS/2 WSeB (Warp Server for e-Buisness) ACP2, H2 1.3.XX, JRE1.6
 
